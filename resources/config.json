@@ -1,16 +1,16 @@
 {
   "app_info": {
-    "latest_version": "0.9.9",
-    "changelog": "• Полный переход на QML\n• Новый дизайн\n• ---",
-    "btn1_text": "Скачать v1.0",
+    "latest_version": "1.0.0",
+    "changelog": "Предв тест",
+    "btn1_text": "Скачать 000v1.0",
     "btn2_text": "Яндекс Диск",
     "btn1_url": "https://ryznexs.pythonanywhere.com/Ryznexs",
     "btn2_url": "https://majestic-mods.ru/load/soft/replacex_0_9_0_beta/14-1-0-192"
   },
   "notification": {
-    "id": 1,
-    "title": "Сайт программы",
-    "message": "---",
+    "id": 2,
+    "title": "Давалка",
+    "message": "--- Банан",
     "btn1_text": "Скачать",
     "btn2_text": "Скачать 2",
     "btn1_url": "https://ryznexs.pythonanywhere.com/Ryznexs",
@@ -20,7 +20,8 @@
     { "name": "Аноним", "amount": 50 },
     { "name": "megadobry", "amount": 100 },
     { "name": "Miguel", "amount": 20 },
-    { "name": "Аноним x2", "amount": 50 }
+    { "name": "Аноним x2", "amount": 50 },
+    { "name": "Pizda-test", "amount": 15000}
   ],
   "links": {
     "telegram": "https://t.me/replacexDev",
