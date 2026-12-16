@@ -20,7 +20,8 @@
     { "name": "Аноним", "amount": 50 },
     { "name": "megadobry", "amount": 100 },
     { "name": "Miguel", "amount": 20 },
-    { "name": "Аноним x2", "amount": 50 }
+    { "name": "Аноним x2", "amount": 50 },
+    { "name": "Test", "amount": 500 }
   ],
   "links": {
     "telegram": "https://t.me/replacexDev",
