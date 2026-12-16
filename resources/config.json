@@ -23,7 +23,10 @@
     { "name": "Аноним x2", "amount": 50 },
     { "name": "Test5", "amount": 500 },
     { "name": "Test4", "amount": 400 },
-    { "name": "Test3", "amount": 300 }
+    { "name": "Test3", "amount": 300 },
+    { "name": "Test2", "amount": 200 },
+    { "name": "Test17", "amount": 175 },
+    { "name": "Test1,5", "amount": 150 }
   ],
   "links": {
     "telegram": "https://t.me/replacexDev",
